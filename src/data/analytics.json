@@ -1,0 +1,92 @@
+{
+  "tacticalOverview": {
+    "kpi": {
+      "totalIncidents24h": 12,
+      "avgResponseTime": "15 min"
+    },
+    "incidentsByType": [
+      { "type": "Structural Fire", "count": 5 },
+      { "type": "Vehicle Accident", "count": 10 },
+      { "type": "Medical Emergency", "count": 8 },
+      { "type": "Hazardous Material", "count": 2 }
+    ],
+    "dailyTrend": [
+      { "date": "2024-10-01", "count": 15 },
+      { "date": "2024-10-02", "count": 12 },
+      { "date": "2024-10-03", "count": 18 },
+      { "date": "2024-10-04", "count": 10 }
+    ],
+    "severityDistribution": [
+      { "name": "Low", "value": 400 },
+      { "name": "Medium", "value": 300 },
+      { "name": "High", "value": 200 }
+    ],
+    "incidentsByTimeSlot": [
+        { "time": "Morning", "count": 12 },
+        { "time": "Afternoon", "count": 25 },
+        { "time": "Evening", "count": 18 },
+        { "time": "Night", "count": 9 }
+    ],
+    "recentIncidents": [
+      { "id": "INC-123", "type": "Medical Emergency", "timestamp": "2024-10-17T14:30:00Z" },
+      { "id": "INC-124", "type": "Structural Fire", "timestamp": "2024-10-17T13:45:00Z" }
+    ]
+  },
+  "strategicInsights": {
+    "kpi": {
+      "responseTimeTargetMet": "92%",
+      "highSeverityChange": "+5%"
+    },
+    "annualTrend": [
+      { "month": "Jan", "count": 120 },
+      { "month": "Feb", "count": 110 },
+      { "month": "Mar", "count": 130 },
+      { "month": "Apr", "count": 125 }
+    ],
+    "quarterlyComparison": [
+      { "quarter": "Q1 2023", "count": 350 },
+      { "quarter": "Q1 2024", "count": 380 },
+      { "quarter": "Q2 2023", "count": 400 },
+      { "quarter": "Q2 2024", "count": 410 }
+    ],
+    "incidentProjection": [
+      { "month": "Nov", "count": 140 },
+      { "month": "Dec", "count": 145 },
+      { "month": "Jan", "projected": 150 }
+    ],
+    "stationPerformance": [
+      { "station": "Station A", "incidents": 50, "avgResponseTime": "12 min" },
+      { "station": "Station B", "incidents": 65, "avgResponseTime": "10 min" },
+      { "station": "Station C", "incidents": 40, "avgResponseTime": "14 min" }
+    ]
+  },
+  "geospatialAnalysis": {
+    "heatmap": [
+      [34.0522, -118.2437, 0.5],
+      [34.053, -118.245, 0.8],
+      [34.054, -118.246, 0.3]
+    ],
+    "hotspots": [
+        { "lat": 34.06, "lng": -118.25, "intensity": 0.9 },
+        { "lat": 34.07, "lng": -118.26, "intensity": 0.7 }
+    ],
+    "topIncidentZones": [
+        { "zone": "Downtown", "incidents": 150, "priorityIndex": 8.5 },
+        { "zone": "Hollywood", "incidents": 120, "priorityIndex": 7.2 },
+        { "zone": "Santa Monica", "incidents": 95, "priorityIndex": 6.8 }
+    ]
+  },
+  "reporting": {
+    "districtFrequency": [
+        { "district": "District 1", "mostFrequent": "Vehicle Accident" },
+        { "district": "District 2", "mostFrequent": "Medical Emergency" },
+        { "district": "District 3", "mostFrequent": "Structural Fire" }
+    ],
+    "annualSummary": {
+        "totalIncidents": 1500,
+        "mostCommonType": "Vehicle Accident",
+        "busiestMonth": "August",
+        "keyTrend": "Increase in hazardous material incidents"
+    }
+  }
+}

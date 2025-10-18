@@ -1,0 +1,38 @@
+[
+  {
+    "id": "INC-001",
+    "type": "Structural Fire",
+    "date": "2024-10-16T08:30:00Z",
+    "location": { "lat": 34.0522, "lng": -118.2437 },
+    "severity": "High",
+    "description": "A fire broke out in a residential building, causing significant damage to the structure. The cause is under investigation.",
+    "hasPriorHistory": false
+  },
+  {
+    "id": "INC-002",
+    "type": "Vehicle Accident",
+    "date": "2024-10-16T14:45:00Z",
+    "location": { "lat": 34.053, "lng": -118.245 },
+    "severity": "Medium",
+    "description": "A two-car collision occurred at a busy intersection. No major injuries were reported, but traffic was heavily affected.",
+    "hasPriorHistory": true
+  },
+  {
+    "id": "INC-003",
+    "type": "Medical Emergency",
+    "date": "2024-10-15T20:15:00Z",
+    "location": { "lat": 34.054, "lng": -118.246 },
+    "severity": "Low",
+    "description": "A person reported chest pains and was transported to the nearest hospital for evaluation.",
+    "hasPriorHistory": false
+  },
+  {
+    "id": "INC-004",
+    "type": "Hazardous Material",
+    "date": "2024-10-15T10:00:00Z",
+    "location": { "lat": 34.055, "lng": -118.247 },
+    "severity": "High",
+    "description": "A chemical spill was reported at an industrial facility. A specialized team was dispatched to contain the situation.",
+    "hasPriorHistory": false
+  }
+]
